@@ -7,7 +7,7 @@ or on multiple lines with a slash and asterisks
 */
 ```
 Comments help readers understand your code. At the very least, you should put a comment above the classes and methods you write containing your name and when you wrote that code.
-#XML Comments
+# XML Comments
 C# supports XML comments. If you know XML, this will be familiar to you. XML comments allow IDEs like VSCode to use Intellisense and show field documentation whenever that field is hovered anywhere in the code.
 
 To use an XML comment use a triple slash on multiple lines before a method, field, or class.<br>
